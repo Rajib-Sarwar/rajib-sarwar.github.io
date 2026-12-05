@@ -1,390 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Chowdhury Md Rajib Sarwar — Senior iOS Engineer</title>
-<meta name="description" content="Senior iOS Engineer with 10+ years in mobile architecture, offline synchronization, and performance. Explore 250+ enterprise apps, Qibrah, and the award-winning DANA project." />
-<meta name="theme-color" content="#fafafa" />
-<meta property="og:title" content="Chowdhury Md Rajib Sarwar — Senior iOS Engineer" />
-<meta property="og:description" content="10+ years building enterprise and consumer iOS apps. Mobile architecture for 250+ apps, independent App Store releases, and award-winning team leadership." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://rajib-sarwar.github.io/" />
-<link rel="canonical" href="https://rajib-sarwar.github.io/" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111'/><text y='68' x='50' text-anchor='middle' font-size='54' font-family='Georgia,serif' fill='%23fafafa'>C</text></svg>" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<style>
-:root{
-  --bg:#fafafa; --panel:#ffffff; --ink:#141414; --muted:#5f5f5f; --faint:#6b6b6b;
-  --line:#e6e4e0; --accent:#1a5c4a; --accent-soft:#eef4f1; --chip:#f2f1ee;
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-  --maxw:980px;
-}
-html[data-theme="dark"]{
-  --bg:#0f0f0f; --panel:#151515; --ink:#ececec; --muted:#a0a0a0; --faint:#a0a0a0;
-  --line:#262626; --accent:#7fd1b3; --accent-soft:#14231e; --chip:#1c1c1c;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{
-  margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
-  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;
-}
-a{color:inherit}
-.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;z-index:99}
-.skip:focus{left:12px;top:12px}
-
-/* ---------- nav ---------- */
-header{
-  position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(12px);
-  background:color-mix(in srgb,var(--bg) 82%,transparent);
-  border-bottom:1px solid transparent;transition:border-color .25s ease;
-}
-header.scrolled{border-bottom-color:var(--line)}
-.nav{max-width:var(--maxw);margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:24px}
-.brand{font-family:var(--serif);font-size:18px;letter-spacing:-.01em;text-decoration:none;font-weight:500;white-space:nowrap}
-.nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
-.nav a.link{
-  text-decoration:none;font-size:14px;color:var(--muted);position:relative;padding-bottom:2px;transition:color .18s ease;
-}
-.nav a.link:hover{color:var(--ink)}
-.nav a.link.active{color:var(--ink)}
-.nav a.link.active::after{
-  content:"";position:absolute;left:0;right:0;bottom:-2px;height:1.5px;background:var(--accent);
-}
-.toggle{
-  margin-left:4px;background:none;border:1px solid var(--line);border-radius:999px;color:var(--muted);
-  width:32px;height:32px;display:grid;place-items:center;cursor:pointer;flex:none;transition:.18s ease;
-}
-.toggle:hover{color:var(--ink);border-color:var(--ink)}
-@media(max-width:640px){
-  .nav{gap:14px;padding:14px 20px;flex-wrap:wrap}
-  .nav ul{gap:16px;margin-left:auto;order:3;width:100%;justify-content:flex-start;padding-top:4px;overflow-x:auto}
-  .nav a.link{font-size:13px}
-}
-
-/* ---------- layout ---------- */
-main{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-section{padding:64px 0;border-top:1px solid var(--line)}
-section:first-of-type{border-top:none}
-h2{
-  font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--faint);margin:0 0 28px;
-}
-
-/* ---------- hero ---------- */
-.hero{padding:80px 0 64px}
-.hero h1{
-  font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,44px);line-height:1.22;
-  letter-spacing:-.02em;margin:0 0 26px;text-wrap:balance;
-}
-.hero p{color:var(--muted);margin:0 0 16px;font-size:17px;max-width:60ch}
-.hero p strong{color:var(--ink);font-weight:500}
-.hero .meta{font-size:14px;color:var(--faint);display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:26px}
-.hero .meta span{display:inline-flex;align-items:center;gap:7px}
-.dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block}
-.avail{
-  display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--accent);
-  background:var(--accent-soft);border-radius:999px;padding:5px 12px;margin-bottom:26px;
-}
-.pulse{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
-
-/* ---------- experience ---------- */
-.job{display:block;padding:22px 0;border-bottom:1px solid var(--line)}
-.job:last-child{border-bottom:none;padding-bottom:0}
-.job-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:4px}
-.job-head h3{font-size:16px;font-weight:600;margin:0;letter-spacing:-.01em}
-.job-head .role{font-size:15px;color:var(--muted)}
-.job-head .date{margin-left:auto;font-family:var(--mono);font-size:12.5px;color:var(--faint);white-space:nowrap}
-.job ul{margin:12px 0 0;padding:0;list-style:none}
-.job li{position:relative;padding-left:18px;color:var(--muted);font-size:15px;margin-bottom:9px}
-.job li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:1.5px;background:var(--faint)}
-.job li b{color:var(--ink);font-weight:500}
-@media(max-width:640px){.job-head .date{margin-left:0;width:100%}}
-
-/* ---------- projects ---------- */
-/* ---------- projects ---------- */
-.projects{display:grid;gap:16px}
-
-
-.card-img {
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  margin-bottom: 16px;
-  object-fit: cover;
-  border: 1px solid var(--line);
-}
-
-
-.card{
-  background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;
-  transition:border-color .2s ease,transform .2s ease;
-}
-.card:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));transform:translateY(-2px)}
-.card-head{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
-.card h3{margin:0;font-size:16px;font-weight:600;letter-spacing:-.01em}
-.card .date{margin-left:auto;font-family:var(--mono);font-size:12.5px;color:var(--faint)}
-.card p{margin:0 0 14px;color:var(--muted);font-size:15px}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{
-  font-family:var(--mono);font-size:11.5px;color:var(--muted);background:var(--chip);
-  border-radius:6px;padding:3px 8px;
-}
-
-/* ---------- skills ---------- */
-.skills{display:grid;gap:20px}
-.skillrow h4{
-  margin:0 0 9px;font-size:13px;font-weight:600;color:var(--ink);letter-spacing:.01em;
-}
-.skillrow .tags .tag{background:transparent;border:1px solid var(--line);color:var(--muted)}
-
-/* ---------- contact ---------- */
-.contact p{color:var(--muted);margin:0 0 24px;font-size:17px;max-width:56ch}
-.contact p a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 40%,transparent)}
-.links{display:flex;flex-wrap:wrap;gap:10px}
-.btn{
-  display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:14px;
-  border:1px solid var(--line);border-radius:10px;padding:9px 14px;color:var(--ink);
-  background:var(--panel);transition:.18s ease;
-}
-.btn:hover{border-color:var(--ink);transform:translateY(-1px)}
-.btn svg{width:15px;height:15px;fill:currentColor;opacity:.75}
-
-footer{
-  max-width:var(--maxw);margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--line);
-  display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px;color:var(--faint);
-}
-footer .built{margin-left:auto}
-
-/* ---------- entrance ---------- */
-.reveal{opacity:1;transform:none}
-.reveal.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
-@media(prefers-reduced-motion:reduce){
-  .reveal,.reveal.in{opacity:1;transform:none;transition:none}
-  html{scroll-behavior:auto}
-  .pulse{animation:none}
-}
-
-.hero{padding:64px 0 48px}
-.hero h1{font-size:clamp(38px,6vw,66px);max-width:16ch;margin-bottom:20px;line-height:1.06}
-.hero .intro{font-size:clamp(20px,3vw,25px);line-height:1.5;color:var(--ink);max-width:40ch}
-.hero .eyebrow{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 22px}
-.hero .links{margin-top:26px}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
-.metric strong{display:block;font:500 clamp(28px,4vw,40px) var(--serif);color:var(--accent)}
-.metric span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
-.award{padding:26px 0 28px;border-top:2px solid var(--accent);border-bottom:1px solid var(--line)}
-.award .eyebrow{font:500 11px var(--mono);letter-spacing:.1em;color:var(--accent);text-transform:uppercase;margin:0 0 10px}
-.award h2{font:500 25px/1.3 var(--serif);text-transform:none;letter-spacing:0;color:var(--ink);margin:0 0 8px}
-.award p{margin:0 0 8px;font-size:14px;color:var(--muted);max-width:78ch}
-.text-link{color:var(--accent);text-underline-offset:4px;font-size:14px}
-.award .award-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin:14px 0 0}
-section{padding:48px 0}
-.job{padding:25px 0}
-.job:first-of-type{padding-top:0}
-.job-head h3{font-size:18px}
-.job-title{font-size:15px;color:var(--ink);margin:3px 0}
-.job-location{font-size:13px;color:var(--muted);margin:0}
-.job-head .date{color:var(--muted)}
-.job li{max-width:88ch;margin-bottom:10px}
-.job li strong{font-weight:600;color:var(--ink)}
-.job .recognition{font-size:14px;color:var(--accent);font-weight:600;margin:14px 0 0}
-.card .project-type{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:10px}
-.card h3{font:500 30px var(--serif)}
-.card .case-list{padding-left:19px;margin:18px 0;font-size:15px;color:var(--muted)}
-.card .case-list li{margin:0 0 9px}
-.card .case-list strong{color:var(--ink);font-weight:600}
-.card .links{margin:20px 0}
-.card-img{display:block;margin:24px 0 0}
-.secondary-projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.education{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.education h3{margin:0 0 6px;font-size:16px}.education p{margin:0;color:var(--muted);font-size:14px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
-@media(max-width:640px){
- .hero{padding-top:42px}.hero h1{font-size:44px}.nav{justify-content:space-between}
- .nav ul{gap:22px}.toggle{margin-left:auto}.metrics{gap:14px}.metric span{font-size:12px}
- .secondary-projects,.education{grid-template-columns:1fr}.card{padding:20px}.award h2{font-size:23px}
- .job-head{display:block}.job-head .date{display:block;margin-top:5px}
-}
-@media(prefers-reduced-motion:reduce){.card,.btn{transition:none}.card:hover,.btn:hover{transform:none}}
-@media print{header,.toggle,.skip{display:none}section{padding:20px 0}.hero{padding:0}.card{break-inside:avoid}.card-img{max-width:400px}.job{break-inside:avoid}body{background:white;color:black}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tekivo</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        h1 {
+            color: #2c3e50;
+            font-size: 2em;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            font-size: 1.5em;
+            margin-top: 40px;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+        }
+        h3 {
+            color: #2c3e50;
+            font-size: 1.2em;
+            margin-top: 25px;
+            font-weight: 600;
+        }
+        p, li {
+            color: #555;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-bottom: 20px;
+        }
+        .meta-info {
+            color: #777;
+            font-style: italic;
+            margin-bottom: 30px;
+            display: block;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .app-section {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #e9ecef;
+        }
+    </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header id="site-header">
- <nav class="nav" aria-label="Primary">
-  <a class="brand" href="#top">Rajib Sarwar</a>
-  <ul>
-   <li><a class="link" href="#experience">Experience</a></li>
-   <li><a class="link" href="#projects">Projects</a></li>
-   <li><a class="link" href="#stack">Expertise</a></li>
-   <li><a class="link" href="#contact">Contact</a></li>
-  </ul>
-  <button class="toggle" id="theme" type="button" aria-label="Switch to dark theme" aria-pressed="false">
-   <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="icon-path" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
-  </button>
- </nav>
-</header>
-<main id="main">
- <section class="hero" id="top" aria-labelledby="name">
-  <p class="eyebrow">Senior iOS Engineer · Mobile Architecture & Technical Leadership</p>
-  <h1 id="name">Chowdhury Md<br>Rajib Sarwar</h1>
-  <p class="intro">I build dependable iOS apps for enterprise teams and everyday users.</p>
-  <p>I lead mobile engineering from client requirements through architecture and delivery. At <strong>Limosys</strong>, I guide mobile technical direction for a transportation SaaS platform and a white-label ecosystem of <strong>250+ apps</strong>, with a focus on reliability and performance. I also build and ship my own products, including <strong>Qibrah</strong>.</p>
-  <div class="links">
-   <a class="btn primary" href="Rajib_Sarwar_Resume.pdf">View one-page resume <span aria-hidden="true">↗</span></a>
-   <a class="btn" href="mailto:md.rajib.sarwar@gmail.com">Get in touch</a>
-   <a class="btn" href="https://github.com/Rajib-Sarwar">GitHub <span aria-hidden="true">↗</span></a>
-  </div>
-  <div class="metrics" aria-label="Selected career results">
-   <div class="metric"><strong>250+</strong><span>Apps in the Limosys ecosystem</span></div>
-   <div class="metric"><strong>75%</strong><span>Fewer new-client deployment steps</span></div>
-   <div class="metric"><strong>10+ years</strong><span>Enterprise and consumer mobile work</span></div>
-  </div>
- </section>
- <aside class="award" aria-labelledby="award-title">
-  <p class="eyebrow">Project recognition · NJIT</p>
-  <h2 id="award-title">2023 Technology Innovation Award</h2>
-  <p><strong>NJLA CUS/ACRL-NJ · DANA mobile apps</strong></p>
-  <p>I led the mobile engineering team from concept to launch of the Digital Archive of Newark Architecture apps. The NJIT team's project received this recognition for technology innovation.</p>
-  <div class="award-links"><a class="text-link" href="#dana">Explore my contribution ↓</a><a class="text-link" href="https://www.njla.org/njal-awards">Official award record ↗</a><a class="text-link" href="NJLA%20Technology%20Innovation%20Award.jpeg">View award image ↗</a></div>
- </aside>
- <section id="experience" aria-labelledby="experience-title">
-  <h2 id="experience-title">Experience</h2>
-  <article class="job">
-   <div class="job-head"><h3>Limosys LLC</h3><span class="date">Jan 2023 — Present</span></div>
-   <p class="job-title">Senior Software Engineer, iOS</p><p class="job-location">Englewood Cliffs, NJ</p>
-   <ul>
-    <li><strong>Lead mobile technical direction.</strong> Translate client needs into delivery plans, mentor engineers, and align mobile and platform teams on release priorities.</li>
-    <li><strong>Reduced deployment steps by 75%.</strong> Replaced hard-coded configuration across 250+ white-label apps with a server-driven pipeline, taking new-client deployment from 20 steps to 5.</li>
-    <li><strong>Modernized the iOS architecture.</strong> Migrated Objective-C MVC monoliths into modular Swift MVVM components, integrated WKWebView JavaScript bridges, and centralized client assets in Amazon S3.</li>
-    <li><strong>Kept driver workflows working through outages.</strong> Built offline persistence and background synchronization for GPS records and signature captures in LSN Driver.</li>
-    <li><strong>Expanded mobile payment options.</strong> Integrated Apple Pay and Google Pay; partnered with Worldpay engineers to diagnose Bluetooth triPOS SDK failures and add diagnostic logging, unblocking in-car payment deployment.</li>
-    <li><strong>Current work:</strong> designing a GraphHopper/Hazelcast map-matching pipeline to snap 10-second GPS updates to road networks for fleet routing.</li>
-    <li>Built an Android counterpart with Kotlin, Jetpack Compose, and MVVM to align architecture across the driver apps.</li>
-   </ul>
-  </article>
-  <article class="job" id="dana">
-   <div class="job-head"><h3>New Jersey Institute of Technology</h3><span class="date">Jan 2022 — Dec 2022</span></div>
-   <p class="job-title">Mobile Programmer / Team Lead</p><p class="job-location">Newark, NJ</p>
-   <p class="recognition">DANA mobile apps · 2023 NJLA CUS/ACRL-NJ Technology Innovation Award</p>
-   <ul>
-    <li><strong>Led the project from concept to launch.</strong> Coordinated iOS, Android, and UI/UX contributors to deliver mobile access to the Digital Archive of Newark Architecture.</li>
-    <li><strong>Connected 3 external APIs with university systems</strong> to power 4 location-aware features, including archive routing and community forums.</li>
-    <li>Mentored developers on UIKit, memory management, and state preservation; translated university stakeholders' requirements into mobile architecture.</li>
-   </ul>
-  </article>
-  <article class="job">
-   <div class="job-head"><h3>Affle <span class="role">(acquired Shoffr)</span></h3><span class="date">Jan 2017 — Aug 2021</span></div>
-   <p class="job-title">Engineering Manager, Mobile</p><p class="job-location">Singapore / Bengaluru, India</p>
-   <ul>
-    <li><strong>Led mobile architecture and iOS delivery for Shoffr.</strong> Built offline synchronization and retailer messaging to support inventory discovery and in-store footfall attribution.</li>
-    <li><strong>Designed and deployed the Vizury mobile SDK.</strong> Used background processing and offline caching to capture behavior and ad impressions within battery and CPU constraints.</li>
-   </ul>
-  </article>
-  <article class="job">
-   <div class="job-head"><h3>AnyConnect</h3><span class="date">Oct 2014 — Jul 2016</span></div>
-   <p class="job-title">Software Engineer, iOS</p><p class="job-location">Dhaka, Bangladesh / Singapore</p>
-   <ul>
-    <li><strong>Stabilized Philips uGrow video streaming.</strong> Fixed A/V rendering and memory issues and improved XMPP/raw-socket connections between the app and IoT cameras.</li>
-    <li><strong>Restored 60 fps UI performance</strong> by moving work off the main thread. Earned promotion and relocation from the Dhaka engineering center to Singapore.</li>
-   </ul>
-  </article>
- </section>
- <section id="projects" aria-labelledby="projects-title">
-  <h2 id="projects-title">Selected products</h2>
-  <div class="projects">
-   <article class="card">
-    <p class="project-type">Independent product · Available on the App Store</p>
-    <div class="card-head"><h3>Qibrah</h3></div>
-    <p>An iOS app for prayer times, Qibla direction, and Quran reading and listening. I designed, built, and launched it independently.</p>
-    <ul class="case-list">
-     <li><strong>Architecture:</strong> SwiftUI and MVVM with local persistence for offline reading progress and bookmarks.</li>
-     <li><strong>Audio:</strong> AVFoundation playback and Live Activities for an ongoing playback experience beyond the app screen.</li>
-     <li><strong>Speech:</strong> on-device Apple Speech recognition with a custom algorithm to synchronize text highlighting with audio progression.</li>
-    </ul>
-    <div class="tags"><span class="tag">SwiftUI</span><span class="tag">MVVM</span><span class="tag">AVFoundation</span><span class="tag">Apple Speech</span><span class="tag">Live Activities</span></div>
-    <div class="links"><a class="btn primary" href="https://apps.apple.com/us/app/qibrah/id6758562594">View Qibrah on the App Store ↗</a></div>
-    <a href="https://apps.apple.com/us/app/qibrah/id6758562594"><img src="qibrah_banner.png" alt="Qibrah app preview" class="card-img" loading="lazy" decoding="async"></a>
-   </article>
-   <div class="secondary-projects">
-    <article class="card">
-     <p class="project-type">Enterprise product · Limosys</p><div class="card-head"><h3>LSN Driver</h3></div>
-     <p>Driver workflows for GPS tracking, dispatch, signature capture, and payments. My work centers on offline continuity, background synchronization, and hardware integration.</p>
-     <div class="tags"><span class="tag">Swift</span><span class="tag">UIKit</span><span class="tag">Core Location</span><span class="tag">Bluetooth</span></div>
-     <div class="links"><a class="text-link" href="https://apps.apple.com/us/app/lsn-driver/id1629740207">View LSN Driver on the App Store ↗</a></div>
-    </article>
-    <article class="card">
-     <p class="project-type">Award-winning project · NJIT</p><div class="card-head"><h3>DANA</h3></div>
-     <p>Mobile access to Newark's architectural archive. I led the mobile team and integrated external APIs with university systems to support location-aware discovery.</p>
-     <div class="tags"><span class="tag">Team leadership</span><span class="tag">UIKit</span><span class="tag">API integration</span></div>
-     <div class="links"><a class="text-link" href="https://www.njla.org/njal-awards">View the 2023 award record ↗</a></div>
-    </article>
-   </div>
-  </div>
- </section>
- <section id="stack" aria-labelledby="stack-title">
-  <h2 id="stack-title">Technical expertise</h2>
-  <div class="skills">
-   <div class="skillrow"><h4>Native mobile</h4><div class="tags"><span class="tag">Swift</span><span class="tag">Objective-C</span><span class="tag">SwiftUI</span><span class="tag">UIKit</span><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">C++ interoperability</span></div></div>
-   <div class="skillrow"><h4>Architecture and data</h4><div class="tags"><span class="tag">MVVM</span><span class="tag">Dependency injection</span><span class="tag">Offline synchronization</span><span class="tag">Core Data</span><span class="tag">REST APIs</span></div></div>
-   <div class="skillrow"><h4>Concurrency and performance</h4><div class="tags"><span class="tag">Swift Concurrency</span><span class="tag">GCD</span><span class="tag">Xcode Instruments</span><span class="tag">Memory management</span><span class="tag">Crash analysis</span></div></div>
-   <div class="skillrow"><h4>Integrations and quality</h4><div class="tags"><span class="tag">Core Location</span><span class="tag">AVFoundation</span><span class="tag">Apple Speech</span><span class="tag">Bluetooth SDKs</span><span class="tag">XCTest</span><span class="tag">XCUITest</span><span class="tag">CI/CD</span></div></div>
-  </div>
- </section>
- <section aria-labelledby="education-title">
-  <h2 id="education-title">Education</h2>
-  <div class="education">
-   <div><h3>MS in Computer Science</h3><p>New Jersey Institute of Technology<br>Sep 2021 — Dec 2022</p></div>
-   <div><h3>BS in Computer Science</h3><p>Ahsanullah University of Science and Technology<br>Aug 2014</p></div>
-  </div>
- </section>
- <section id="contact" class="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">Let's build something useful</h2>
-  <p>I'm interested in Senior, Staff, and Lead Mobile Engineer opportunities in New York City, with a focus on iOS architecture, technical leadership, performance, and reliable product delivery. My growing interest in on-device AI builds on this production mobile experience.</p>
-  <p><a href="mailto:md.rajib.sarwar@gmail.com">md.rajib.sarwar@gmail.com</a></p>
-  <div class="links">
-   <a class="btn primary" href="mailto:md.rajib.sarwar@gmail.com">Email me</a>
-   <a class="btn" href="Rajib_Sarwar_Resume.pdf">One-page resume ↗</a>
-   <a class="btn" href="https://linkedin.com/in/rajib-sarwar">LinkedIn ↗</a>
-   <a class="btn" href="https://github.com/Rajib-Sarwar">GitHub ↗</a>
-   <a class="btn" href="tel:+19294624715">+1 (929) 462-4715</a>
-  </div>
- </section>
-</main>
-<footer><span>© <span id="year">2026</span> Chowdhury Md Rajib Sarwar</span></footer>
-<script>
-(function () {
- var root=document.documentElement, button=document.getElementById('theme'), stored=null;
- try { stored=localStorage.getItem('theme'); } catch(e) {}
- function setTheme(t) {
-  root.setAttribute('data-theme',t);
-  document.querySelector('meta[name="theme-color"]').setAttribute('content',t==='dark'?'#0f0f0f':'#fafafa');
-  button.setAttribute('aria-label',t==='dark'?'Switch to light theme':'Switch to dark theme');
-  button.setAttribute('aria-pressed',String(t==='dark'));
-  document.getElementById('icon-path').setAttribute('d',t==='dark'?'M12 4v1m0 14v1m8-8h-1M5 12H4m13.7-5.7-.7.7M7 17l-.7.7m11.4 0-.7-.7M7 7l-.7-.7M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z':'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z');
- }
- var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
- setTheme(stored==='light'||stored==='dark'?stored:(dark?'dark':'light'));
- button.addEventListener('click',function(){var next=root.getAttribute('data-theme')==='dark'?'light':'dark';setTheme(next);try{localStorage.setItem('theme',next);}catch(e){}});
- var header=document.getElementById('site-header');
- function onScroll(){header.classList.toggle('scrolled',window.scrollY>8);}
- onScroll();window.addEventListener('scroll',onScroll,{passive:true});
- if('IntersectionObserver' in window){
-  var links=Array.from(document.querySelectorAll('.nav a.link'));
-  var spy=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting)return;links.forEach(function(l){var active=l.hash==='#'+e.target.id;l.classList.toggle('active',active);if(active)l.setAttribute('aria-current','location');else l.removeAttribute('aria-current');});});},{rootMargin:'-15% 0px -60% 0px'});
-  links.forEach(function(l){var section=document.querySelector(l.hash);if(section)spy.observe(section);});
- }
- document.getElementById('year').textContent=new Date().getFullYear();
-})();
-</script>
+
+    <div class="container">
+        <h1>Privacy Policy for Tekivo Apps</h1>
+        <span class="meta-info"><strong>Effective Date:</strong> February 1, 2026<br><strong>Last Updated:</strong> December 4, 2026</span>
+
+        <p>Your privacy is important to us. At <strong>Tekivo</strong>, we build applications designed to be simple, useful, and secure. This policy explains how our applications handle your data.</p>
+
+        <p><strong>General Principle:</strong> We believe in collecting as little data as possible. Unless explicitly stated below, our apps do not collect, store, or share your personal information (such as your name, email, photos, or contacts) with our servers.</p>
+
+        <h2>App-Specific Data Usage</h2>
+        <p>Different apps require different permissions to function correctly. Please see the section below relevant to the app you are using.</p>
+
+        <div class="app-section">
+            <h3>1. Universal Remote (TV)</h3>
+            <p>To function as a remote control, this app requires access to your local network.</p>
+            <ul>
+                <li><strong>Local Network Information:</strong> The app scans your local Wi-Fi network for the sole purpose of discovering compatible Smart TVs (e.g., Samsung, LG, Roku). This process may detect the local IP addresses and names of devices on your network.</li>
+                <li><strong>Data Handling:</strong> This information is processed <strong>locally on your device</strong>. Connection details (like your TV's IP address) may be saved on your device to allow for quicker reconnection. This data is never transmitted to Tekivo servers.</li>
+            </ul>
+        </div>
+
+        <div class="app-section">
+            <h3>2. Qibrah</h3>
+            <p>To provide accurate prayer times and recitation features, this app requires specific permissions.</p>
+            <ul>
+                <li><strong>Location Data:</strong> We ask for access to your location solely to calculate accurate Prayer Times and Qibla direction relative to your position. This calculation happens locally on your device. Your location data is never transmitted to our servers.</li>
+                <li><strong>Microphone Usage:</strong> We ask for microphone access to enable the "Recitation Coach" feature, which helps track your reading progress. Your voice is processed locally on your device and is never recorded, stored, or uploaded.</li>
+            </ul>
+        </div>
+
+        <div class="app-section" id="bubbo-trace-draw">
+            <h3>3. Bubbo Trace &amp; Draw</h3>
+            <p>Bubbo Trace &amp; Draw is a learning app made for young children. It does not collect, store, share, or sell any personal information, and it works completely offline.</p>
+            <ul>
+                <li><strong>No Data Collection:</strong> The app has no accounts or sign-in, no advertising, no analytics or tracking, no in-app purchases, and no links out of the app. It does not use the internet.</li>
+                <li><strong>Progress and Settings:</strong> Tracing stars, the chosen crayon colour, and the music setting are saved <strong>only on your device</strong> so your child can pick up where they left off. They are never transmitted to Tekivo servers and are removed when the app is deleted.</li>
+                <li><strong>Saving Drawings (Photos):</strong> When your child taps Save in the Art Studio, the app asks for permission to <strong>add</strong> the drawing to your device's photo library, so you can keep it. This is add-only access: the app cannot see, read, or change any other photos. Drawings are never uploaded. You can turn this permission off at any time in your device's Settings; the rest of the app keeps working.</li>
+            </ul>
+        </div>
+
+        <div class="app-section" id="bubbo-shapes">
+            <h3>4. Bubbo Shapes</h3>
+            <p>Bubbo Shapes is a shapes and colors learning app made for young children. It does not collect, store, share, or sell any personal information, and it works completely offline.</p>
+            <ul>
+                <li><strong>No Data Collection:</strong> The app has no accounts or sign-in, no advertising, no analytics or tracking, no in-app purchases, and no links out of the app. It does not use the internet.</li>
+                <li><strong>No Permissions:</strong> The app does not ask for access to photos, the camera, the microphone, location, or contacts.</li>
+                <li><strong>Progress and Settings:</strong> The stars earned in each game and the music setting are saved <strong>only on your device</strong>. They are never transmitted to Tekivo servers and are removed when the app is deleted.</li>
+            </ul>
+        </div>
+
+        <h2>Third-Party Services</h2>
+        <p>Our applications do not use third-party analytics or advertising services that track you across other apps or websites.</p>
+
+        <h2>Children's Privacy</h2>
+        <p>We do not knowingly collect any personal information from children under the age of 13. Bubbo Trace &amp; Draw and Bubbo Shapes are designed for children and collect no personal information at all, in line with the Children's Online Privacy Protection Act (COPPA) and similar laws such as the GDPR. If you believe we have inadvertently collected such information, please contact us so we can promptly remove it.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this policy from time to time. Any changes will be reflected on this page, and the "Last Updated" date at the top will be updated.</p>
+
+        <h2>Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or our apps, please contact us at: <a href="mailto:contact@tekivo.org">contact@tekivo.org</a></p>
+    </div>
+
 </body>
 </html>
